@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://et6666660-eng.github.io/tenon-w29-tenonsmart-din18252-apartment-retrofit-2026/sitemap.xml
